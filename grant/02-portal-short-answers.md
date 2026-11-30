@@ -28,6 +28,6 @@ Yes. At a minimum of $50,000 total costs for one year, we would preserve core Ai
 
 ## Other funding
 
-Confirm the ~33% effort figure with Sponsored Projects before portal paste. (107 words below.)
+Confirm the ~33% effort figure with Sponsored Projects before portal paste. (94 words below.)
 
-This project is not currently supported by another overlapping award and has no pending overlapping application. We are continuing to pursue complementary funding as the work progresses. Coalition funding will cover approximately 33% of the PI’s effort dedicated to this project; Children’s Hospital Los Angeles (CHLA) institutional and mentor laboratory support (JinSeok Park, PhD) will cover the remaining effort and provide general infrastructure, including established dECM capability, so the aims can be completed successfully. That CHLA/mentor support does not fund the Aim-specific supplies or the dedicated effort requested here for architectural benchmarking and WEE1 assays. There is therefore no scientific or budgetary overlap with this Coalition proposal.
+This project is not currently supported by another overlapping award and has no pending overlapping application. We are continuing to pursue complementary funding as the work progresses. Coalition funding will cover approximately 33% of the PI’s effort; Children’s Hospital Los Angeles (CHLA) institutional and mentor laboratory support (JinSeok Park, PhD) will cover the remaining effort and general infrastructure, including established dECM capability. That CHLA/mentor support does not fund the Aim-specific supplies or dedicated effort requested here for architectural benchmarking and WEE1 assays. There is therefore no scientific or budgetary overlap with this Coalition proposal.
