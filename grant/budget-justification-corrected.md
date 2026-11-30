@@ -1,51 +1,47 @@
-# Budget justification — corrected draft
+# Budget justification — paste-ready
 
-Confirm final dollars with Ernesto before portal upload. This fixes the math and aligns the personnel description with the dECM / WEE1 aims.
+Confirm final salary/fringe line items with Ernesto before upload.
 
-## Period
+## Summary
 
-- From: **3/1/2027**
-- Through: **2/29/2028** (12 months; not 3/30/2028)
-
-## Corrected personnel math (planning)
-
-Assuming institutional base salary **$85,566**, **51% effort (6.12 calendar months)**, fringe **24.8%**, and **$60,000 total costs** with **IDC = 10% of direct costs**:
-
-| Line | Amount |
+| Item | Amount |
 | --- | ---: |
-| Salary requested (51% of $85,566) | **$43,639** |
-| Fringe benefits (24.8% of salary requested) | **$10,822** |
-| **Total direct costs** | **$54,545** |
+| Direct costs | **$54,545** |
 | Indirect costs (10% of direct) | **$5,455** |
 | **Total costs** | **$60,000** |
+| Period | March 1, 2027 – February 29, 2028 |
 
-Do **not** put $54,545 in the Salary Requested column and $5,455 in Fringe. Those numbers are total direct and IDC, not salary and fringe.
+Approximate direct split:
 
-## Budget Justification (paste-ready)
+| Category | Amount |
+| --- | ---: |
+| Personnel (salary + fringe) | **$35,595** |
+| Supplies | **$18,950** |
+| Travel | **$0** |
+| Other direct | **$0** |
+
+## Budget Justification
 
 **Year 1 (March 1, 2027 – February 29, 2028)**
 
-**Personnel**  
-Chandra Kaladhar Vemula, PhD (PD/PI, 51% effort; 6.12 calendar months). Dr. Vemula will lead experimental design and execution for Aims 1 and 2, including production and quality control of skeletal muscle dECM scaffolds, reseeding and architectural benchmarking of FPRMS/FNRMS cultures, confocal reflectance and immunofluorescence imaging, in situ cell-cycle and replication-stress mapping, and WEE1 genetic and pharmacologic studies (including Debio-0123). He will analyze data, prepare figures and progress reports, and coordinate resource sharing. The institutional fringe benefit rate applied to this appointment is 24.8%.
+**A. Personnel**  
+Chandra Kaladhar Vemula, PhD (PD/PI, 33.3% effort; 4.0 calendar months). Dr. Vemula will devote 33.3% effort to this project and will lead experimental design and execution for Aims 1 and 2. He will benchmark established skeletal muscle dECM scaffolds for FPRMS architecture against patient/PDX histology and standard 2D, collagen, and Matrigel cultures; perform confocal reflectance and immunofluorescence imaging; map cell-cycle and replication-stress states across alveolar-like niches; and test WEE1 dependence using genetic disruption and Debio-0123. He will analyze data, prepare figures and progress reports, and coordinate method/resource sharing with the RMS community under mentorship of JinSeok Park, PhD. The institutional fringe benefit rate for faculty and staff is 24.8%. Remaining effort and general laboratory infrastructure, including established dECM capability, will be supported by CHLA / mentor laboratory sources that do not overlap this request.
 
-**Supplies**  
-No supply costs are requested on this award. Consumables required for dECM production, cell culture, imaging, and WEE1 assays will be provided through mentor laboratory / institutional support that does not overlap this request. **[CONFIRM with Ernesto and Dr. Park.]**
+**B. Supply Costs (consumable / disposable): $18,950**  
+Supplies support Aim-specific assays on the established dECM platform and comparator cultures:
+- Cell culture media: DMEM ($300 × 5) and FBS ($1,000 × 2)
+- Antibodies for imaging and biochemical readouts (pCDK2, CDK2, WEE1, γH2A.X, GAPDH, PAX3-FOXO1, and related markers; ~$500 × ~10 antibodies)
+- ECM reagents for comparator matrices: collagen type I and/or Matrigel ($500 × 2)
+- WEE1 inhibitor (Debio-0123) and related pharmacologic reagents
+- General disposables for culture, staining, and imaging
 
-**Travel**  
+No budget is requested for dECM production because the dECM platform is already established in the laboratory.
+
+**C. Travel Costs**  
 No travel costs are requested.
 
-**Other direct costs**  
-No other direct costs are requested.
+**D. Other Direct Expenses**  
+No additional direct expense categories are requested.
 
-**Indirect costs**  
+**E. Indirect Costs**  
 Indirect costs are requested at 10% of total direct costs ($5,455), for total project costs of $60,000.
-
-## What was wrong in the uploaded file
-
-1. **Table columns scrambled** — base salary / salary requested / fringe / total do not add correctly.
-2. **$54,545 and $5,455** look like **direct + IDC**, but were placed as **salary + fringe**.
-3. **Fringe cannot be $5,455** if salary is ~$43.6k at 24.8% (fringe should be ~$10.8k).
-4. **End date 3/30/2028** — use a 12-month end date (**2/28/2028** or **2/29/2028**).
-5. **Personnel description** is too generic (“biochemical assays… molecular mechanism”); it should name **dECM / WEE1 / imaging** work.
-6. **“No supply costs”** is only OK if mentor support truly covers reagents; state that explicitly and confirm.
-7. Header says **DIRECT COSTS ONLY** but justification mentions IDC — show IDC separately from the direct-cost subtotal.
