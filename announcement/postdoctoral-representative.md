@@ -1,8 +1,6 @@
-# Postdoctoral representative for this year
+# Postdoctoral representative
 
-Recorded December 2, 2026 (Pacific time), from the election notice: Chandra Kaladhar Vemula, PhD, was elected the new postdoctoral representative for this year.
-
-Public affiliation used below is the Park Laboratory listing at Children's Hospital Los Angeles (Keck School of Medicine of USC), email cvemula@chla.usc.edu.
+Chandra Kaladhar Vemula, PhD, postdoctoral fellow in the Park Laboratory at Children's Hospital Los Angeles, is Postdoctoral Representative for December 1, 2026 through November 30, 2027. The role is with the Office of Research Postdoctoral Affairs (ORPA) in Training, Education, Career Planning and Development (TECPAD).
 
 The shareable page is `announcement/index.html`.
 
@@ -11,21 +9,13 @@ The shareable page is `announcement/index.html`.
 Put this above the postdoctoral fellow line. Most recent appointment first.
 
 ```
-2026–present. Postdoctoral Representative, Children's Hospital Los Angeles, Los Angeles, CA.
+2026–2027. Postdoctoral Representative, Children's Hospital Los Angeles, Los Angeles, CA.
 ```
-
-Use the next line instead if the seat is the USC Postdoctoral Association constituency role, historically titled "CHLA Representative":
-
-```
-2026–present. CHLA Representative, USC Postdoctoral Association, Los Angeles, CA.
-```
-
-When the appointment letter gives an end date, replace "present" with that year. A one-year term elected in December 2026 is often 2026–2027. That end year is not on the election note, so it is not filled in here.
 
 Optional sentence for the personal statement, only if service belongs in that paragraph:
 
 ```
-In December 2026 I was elected postdoctoral representative at Children's Hospital Los Angeles.
+From December 2026 through November 2027 I am serving as Postdoctoral Representative at Children's Hospital Los Angeles.
 ```
 
 ## Note to fellow postdocs
@@ -34,7 +24,7 @@ Subject: Postdoctoral representative for this year
 
 Dear colleagues,
 
-I was elected postdoctoral representative for this year. I am a postdoctoral fellow in the Park laboratory at Children's Hospital Los Angeles.
+I am serving as postdoctoral representative at Children's Hospital Los Angeles for December 1, 2026 through November 30, 2027. I am a postdoctoral fellow in the Park laboratory.
 
 Please write to me at cvemula@chla.usc.edu when something about training, community, or the day-to-day postdoctoral experience should go to the Office of Research Postdoctoral Affairs.
 
@@ -47,17 +37,15 @@ Subject: Elected postdoctoral representative
 
 Dear Dr. Park,
 
-I was elected postdoctoral representative for this year at Children's Hospital Los Angeles. I will keep the laboratory posted as the term gets underway.
+I am serving as postdoctoral representative at Children's Hospital Los Angeles from December 1, 2026 through November 30, 2027. I will keep the laboratory posted as the term gets underway.
 
 Thank you,  
 Chandra
 
 ## LinkedIn
 
-I was elected postdoctoral representative for this year at Children's Hospital Los Angeles. I am grateful to serve fellow research postdoctoral scholars and to work with the Office of Research Postdoctoral Affairs on the questions that matter to our community.
+I am serving as Postdoctoral Representative at Children's Hospital Los Angeles from December 2026 through November 2027. I am grateful to serve fellow research postdoctoral scholars and to work with the Office of Research Postdoctoral Affairs.
 
-## Still open
+## Still to confirm on the signed responsibilities document
 
-- Official body name, if it is not "Postdoctoral Representative, Children's Hospital Los Angeles"
-- Term start and end dates from the appointment or election notice
-- Anything the office asks representatives to say in a first message to postdocs
+Match the biosketch wording to the title on the DocuSign document before you upload a biosketch. The term dates above are the ones given for this year of service.
