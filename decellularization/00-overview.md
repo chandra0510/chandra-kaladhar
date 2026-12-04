@@ -23,7 +23,7 @@ This draft does **not** replace IACUC, biosafety, or institutional SOP approval.
 | [04-muscle-protocol.md](04-muscle-protocol.md) | Skeletal muscle DET with 4% SDC (SDS alternative noted) |
 | [05-quality-control.md](05-quality-control.md) | How-to: dry-weight DNA, DAPI, one DNase rescue + re-QC |
 | [06-storage-and-reseeding.md](06-storage-and-reseeding.md) | Formalin (histology only) vs live scaffold storage; sterilization; reseeding |
-| [07-troubleshooting.md](07-troubleshooting.md) | Common failure modes |
+| [07-troubleshooting.md](07-troubleshooting.md) | Failure modes; why SDS-clear dECM turns white in PBS |
 | [08-references.md](08-references.md) | Primary citations |
 | [09-nh4oh-alternative.md](09-nh4oh-alternative.md) | Full NH₄OH / Triton step-by-step process (± trypsin) |
 | [CHECKLIST.md](CHECKLIST.md) | Run sheet before each batch |
